@@ -181,8 +181,6 @@ The findings should not be interpreted as evidence of consciousness or genuine T
 
 M.Sc. Electrical Engineering and Data Science | B.Sc. Computer Science and Cognitive & Brain Sciences
 
-Research interests: mechanistic interpretability, machine learning, computational neuroscience and multimodal representation learning.
-
 [GitHub](https://github.com/NoaKonforti) | [LinkedIn](https://www.linkedin.com/in/noa-konforti/)
 
 ### AI Assistance Disclosure
