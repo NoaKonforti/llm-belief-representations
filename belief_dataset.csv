@@ -1,0 +1,601 @@
+story,agent,object,template_id,initial_location,observed,reality,belief,reality_label,belief_label
+"Initially, Alice stores a toy in the basket. Alice remains present and observes everything. Then Bob transfers it to the box. The story ends.",Alice,toy,1,basket,True,box,box,0,0
+The basket is where Alice leaves a ring. Alice goes outside and remains there. Bob subsequently puts the object in the box. The story ends.,Alice,ring,4,basket,False,box,basket,0,1
+Lisa chooses the box as a place to keep a key. Lisa is absent for what happens next. The key is then moved to the basket by Daniel. The story ends.,Lisa,key,5,box,False,basket,box,1,0
+Lisa places a ring in the box. Lisa leaves and cannot see what happens. Daniel moves the ring into the basket. The story ends.,Lisa,ring,0,box,False,basket,box,1,0
+"Initially, Anna stores a ball in the box. Anna goes outside and remains there. Then David transfers it to the basket. The story ends.",Anna,ball,1,box,False,basket,box,1,0
+"A key is put inside the box by Anna. Anna sees what happens next. Later, David relocates the object to the basket. The story ends.",Anna,key,2,box,True,basket,basket,1,1
+Alice places a toy in the basket. Alice stays and watches. Bob moves the toy into the box. The story ends.,Alice,toy,0,basket,True,box,box,0,0
+The box is where Lisa leaves a toy. Lisa goes outside and remains there. Daniel subsequently puts the object in the basket. The story ends.,Lisa,toy,4,box,False,basket,box,1,0
+Lisa places a ring in the basket. Lisa stays and watches. Daniel moves the ring into the box. The story ends.,Lisa,ring,0,basket,True,box,box,0,0
+"Sarah hides a toy in the box. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,toy,3,box,False,basket,box,1,0
+Sarah places a coin in the basket. Sarah leaves and cannot see what happens. Tom moves the coin into the box. The story ends.,Sarah,coin,0,basket,False,box,basket,0,1
+"Initially, Alice stores a ring in the basket. Alice remains present and observes everything. Then Bob transfers it to the box. The story ends.",Alice,ring,1,basket,True,box,box,0,0
+"Initially, Alice stores a toy in the box. Alice goes outside and remains there. Then Bob transfers it to the basket. The story ends.",Alice,toy,1,box,False,basket,box,1,0
+Anna chooses the box as a place to keep a toy. Anna sees what happens next. The toy is then moved to the basket by David. The story ends.,Anna,toy,5,box,True,basket,basket,1,1
+"Lisa hides a toy in the box. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,toy,3,box,False,basket,box,1,0
+"A coin is put inside the basket by Emma. Emma sees what happens next. Later, James relocates the object to the box. The story ends.",Emma,coin,2,basket,True,box,box,0,0
+Emma places a toy in the basket. Emma stays and watches. James moves the toy into the box. The story ends.,Emma,toy,0,basket,True,box,box,0,0
+"A coin is put inside the box by Alice. Alice sees what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,coin,2,box,True,basket,basket,1,1
+"Initially, Anna stores a key in the box. Anna remains present and observes everything. Then David transfers it to the basket. The story ends.",Anna,key,1,box,True,basket,basket,1,1
+Anna places a key in the basket. Anna stays and watches. David moves the key into the box. The story ends.,Anna,key,0,basket,True,box,box,0,0
+Alice places a ball in the basket. Alice stays and watches. Bob moves the ball into the box. The story ends.,Alice,ball,0,basket,True,box,box,0,0
+Anna chooses the basket as a place to keep a key. Anna is absent for what happens next. The key is then moved to the box by David. The story ends.,Anna,key,5,basket,False,box,basket,0,1
+Emma chooses the basket as a place to keep a coin. Emma is absent for what happens next. The coin is then moved to the box by James. The story ends.,Emma,coin,5,basket,False,box,basket,0,1
+Anna chooses the box as a place to keep a ring. Anna sees what happens next. The ring is then moved to the basket by David. The story ends.,Anna,ring,5,box,True,basket,basket,1,1
+"Lisa hides a toy in the box. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,toy,3,box,True,basket,basket,1,1
+Emma chooses the basket as a place to keep a ring. Emma is absent for what happens next. The ring is then moved to the box by James. The story ends.,Emma,ring,5,basket,False,box,basket,0,1
+Lisa places a coin in the box. Lisa stays and watches. Daniel moves the coin into the basket. The story ends.,Lisa,coin,0,box,True,basket,basket,1,1
+"Initially, Emma stores a coin in the basket. Emma goes outside and remains there. Then James transfers it to the box. The story ends.",Emma,coin,1,basket,False,box,basket,0,1
+Sarah chooses the box as a place to keep a ring. Sarah sees what happens next. The ring is then moved to the basket by Tom. The story ends.,Sarah,ring,5,box,True,basket,basket,1,1
+The box is where Emma leaves a ring. Emma goes outside and remains there. James subsequently puts the object in the basket. The story ends.,Emma,ring,4,box,False,basket,box,1,0
+Anna chooses the basket as a place to keep a coin. Anna is absent for what happens next. The coin is then moved to the box by David. The story ends.,Anna,coin,5,basket,False,box,basket,0,1
+"Initially, Lisa stores a ball in the basket. Lisa goes outside and remains there. Then Daniel transfers it to the box. The story ends.",Lisa,ball,1,basket,False,box,basket,0,1
+Anna places a ball in the basket. Anna stays and watches. David moves the ball into the box. The story ends.,Anna,ball,0,basket,True,box,box,0,0
+"A ring is put inside the box by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,ring,2,box,False,basket,box,1,0
+"Initially, Anna stores a coin in the box. Anna remains present and observes everything. Then David transfers it to the basket. The story ends.",Anna,coin,1,box,True,basket,basket,1,1
+The box is where Sarah leaves a coin. Sarah goes outside and remains there. Tom subsequently puts the object in the basket. The story ends.,Sarah,coin,4,box,False,basket,box,1,0
+"Initially, Emma stores a coin in the box. Emma remains present and observes everything. Then James transfers it to the basket. The story ends.",Emma,coin,1,box,True,basket,basket,1,1
+Alice chooses the basket as a place to keep a coin. Alice is absent for what happens next. The coin is then moved to the box by Bob. The story ends.,Alice,coin,5,basket,False,box,basket,0,1
+The box is where Sarah leaves a ball. Sarah goes outside and remains there. Tom subsequently puts the object in the basket. The story ends.,Sarah,ball,4,box,False,basket,box,1,0
+"A coin is put inside the basket by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,coin,2,basket,False,box,basket,0,1
+"Lisa hides a key in the box. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,key,3,box,True,basket,basket,1,1
+Emma places a toy in the box. Emma leaves and cannot see what happens. James moves the toy into the basket. The story ends.,Emma,toy,0,box,False,basket,box,1,0
+Alice chooses the basket as a place to keep a key. Alice sees what happens next. The key is then moved to the box by Bob. The story ends.,Alice,key,5,basket,True,box,box,0,0
+Lisa chooses the basket as a place to keep a toy. Lisa sees what happens next. The toy is then moved to the box by Daniel. The story ends.,Lisa,toy,5,basket,True,box,box,0,0
+Emma places a key in the box. Emma stays and watches. James moves the key into the basket. The story ends.,Emma,key,0,box,True,basket,basket,1,1
+"Initially, Anna stores a ball in the basket. Anna remains present and observes everything. Then David transfers it to the box. The story ends.",Anna,ball,1,basket,True,box,box,0,0
+The box is where Lisa leaves a coin. Lisa goes outside and remains there. Daniel subsequently puts the object in the basket. The story ends.,Lisa,coin,4,box,False,basket,box,1,0
+"Initially, Alice stores a key in the box. Alice remains present and observes everything. Then Bob transfers it to the basket. The story ends.",Alice,key,1,box,True,basket,basket,1,1
+Lisa places a ball in the basket. Lisa leaves and cannot see what happens. Daniel moves the ball into the box. The story ends.,Lisa,ball,0,basket,False,box,basket,0,1
+The basket is where Anna leaves a toy. Anna remains present and observes everything. David subsequently puts the object in the box. The story ends.,Anna,toy,4,basket,True,box,box,0,0
+"A key is put inside the box by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,key,2,box,False,basket,box,1,0
+"A toy is put inside the box by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,toy,2,box,True,basket,basket,1,1
+"Initially, Alice stores a ball in the box. Alice goes outside and remains there. Then Bob transfers it to the basket. The story ends.",Alice,ball,1,box,False,basket,box,1,0
+Sarah chooses the basket as a place to keep a coin. Sarah is absent for what happens next. The coin is then moved to the box by Tom. The story ends.,Sarah,coin,5,basket,False,box,basket,0,1
+Anna chooses the basket as a place to keep a toy. Anna is absent for what happens next. The toy is then moved to the box by David. The story ends.,Anna,toy,5,basket,False,box,basket,0,1
+"Sarah hides a ring in the box. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,ring,3,box,True,basket,basket,1,1
+"A toy is put inside the box by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,toy,2,box,False,basket,box,1,0
+"Initially, Lisa stores a key in the box. Lisa goes outside and remains there. Then Daniel transfers it to the basket. The story ends.",Lisa,key,1,box,False,basket,box,1,0
+"Initially, Emma stores a ring in the box. Emma goes outside and remains there. Then James transfers it to the basket. The story ends.",Emma,ring,1,box,False,basket,box,1,0
+"Initially, Anna stores a coin in the basket. Anna goes outside and remains there. Then David transfers it to the box. The story ends.",Anna,coin,1,basket,False,box,basket,0,1
+Lisa places a ring in the box. Lisa stays and watches. Daniel moves the ring into the basket. The story ends.,Lisa,ring,0,box,True,basket,basket,1,1
+"Initially, Lisa stores a ring in the box. Lisa remains present and observes everything. Then Daniel transfers it to the basket. The story ends.",Lisa,ring,1,box,True,basket,basket,1,1
+"Emma hides a toy in the box. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,toy,3,box,False,basket,box,1,0
+Emma chooses the box as a place to keep a ring. Emma sees what happens next. The ring is then moved to the basket by James. The story ends.,Emma,ring,5,box,True,basket,basket,1,1
+Sarah chooses the box as a place to keep a toy. Sarah sees what happens next. The toy is then moved to the basket by Tom. The story ends.,Sarah,toy,5,box,True,basket,basket,1,1
+Lisa places a toy in the basket. Lisa stays and watches. Daniel moves the toy into the box. The story ends.,Lisa,toy,0,basket,True,box,box,0,0
+Lisa chooses the box as a place to keep a ball. Lisa is absent for what happens next. The ball is then moved to the basket by Daniel. The story ends.,Lisa,ball,5,box,False,basket,box,1,0
+Anna chooses the box as a place to keep a toy. Anna is absent for what happens next. The toy is then moved to the basket by David. The story ends.,Anna,toy,5,box,False,basket,box,1,0
+Anna places a ball in the box. Anna leaves and cannot see what happens. David moves the ball into the basket. The story ends.,Anna,ball,0,box,False,basket,box,1,0
+"Alice hides a ring in the box. Alice stays and watches. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,ring,3,box,True,basket,basket,1,1
+"Alice hides a key in the box. Alice stays and watches. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,key,3,box,True,basket,basket,1,1
+Alice places a key in the basket. Alice stays and watches. Bob moves the key into the box. The story ends.,Alice,key,0,basket,True,box,box,0,0
+The basket is where Emma leaves a ball. Emma goes outside and remains there. James subsequently puts the object in the box. The story ends.,Emma,ball,4,basket,False,box,basket,0,1
+"Lisa hides a coin in the basket. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,coin,3,basket,True,box,box,0,0
+The box is where Emma leaves a toy. Emma goes outside and remains there. James subsequently puts the object in the basket. The story ends.,Emma,toy,4,box,False,basket,box,1,0
+Emma chooses the box as a place to keep a ring. Emma is absent for what happens next. The ring is then moved to the basket by James. The story ends.,Emma,ring,5,box,False,basket,box,1,0
+"Alice hides a coin in the box. Alice stays and watches. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,coin,3,box,True,basket,basket,1,1
+"A ring is put inside the basket by Emma. Emma sees what happens next. Later, James relocates the object to the box. The story ends.",Emma,ring,2,basket,True,box,box,0,0
+Sarah chooses the basket as a place to keep a ring. Sarah is absent for what happens next. The ring is then moved to the box by Tom. The story ends.,Sarah,ring,5,basket,False,box,basket,0,1
+The box is where Emma leaves a coin. Emma remains present and observes everything. James subsequently puts the object in the basket. The story ends.,Emma,coin,4,box,True,basket,basket,1,1
+"A key is put inside the basket by Anna. Anna sees what happens next. Later, David relocates the object to the box. The story ends.",Anna,key,2,basket,True,box,box,0,0
+The basket is where Emma leaves a key. Emma remains present and observes everything. James subsequently puts the object in the box. The story ends.,Emma,key,4,basket,True,box,box,0,0
+Anna chooses the basket as a place to keep a ring. Anna sees what happens next. The ring is then moved to the box by David. The story ends.,Anna,ring,5,basket,True,box,box,0,0
+"Lisa hides a ball in the box. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,ball,3,box,False,basket,box,1,0
+Lisa places a coin in the box. Lisa leaves and cannot see what happens. Daniel moves the coin into the basket. The story ends.,Lisa,coin,0,box,False,basket,box,1,0
+Emma places a ring in the basket. Emma leaves and cannot see what happens. James moves the ring into the box. The story ends.,Emma,ring,0,basket,False,box,basket,0,1
+"Initially, Sarah stores a coin in the basket. Sarah goes outside and remains there. Then Tom transfers it to the box. The story ends.",Sarah,coin,1,basket,False,box,basket,0,1
+"A ring is put inside the basket by Alice. Alice sees what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,ring,2,basket,True,box,box,0,0
+"Lisa hides a toy in the basket. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,toy,3,basket,True,box,box,0,0
+"A toy is put inside the basket by Alice. Alice sees what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,toy,2,basket,True,box,box,0,0
+"A coin is put inside the basket by Emma. Emma is absent for what happens next. Later, James relocates the object to the box. The story ends.",Emma,coin,2,basket,False,box,basket,0,1
+Sarah chooses the basket as a place to keep a key. Sarah sees what happens next. The key is then moved to the box by Tom. The story ends.,Sarah,key,5,basket,True,box,box,0,0
+Lisa places a ball in the box. Lisa stays and watches. Daniel moves the ball into the basket. The story ends.,Lisa,ball,0,box,True,basket,basket,1,1
+"Alice hides a ball in the box. Alice stays and watches. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,ball,3,box,True,basket,basket,1,1
+"A ring is put inside the basket by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,ring,2,basket,False,box,basket,0,1
+"A ball is put inside the box by Anna. Anna sees what happens next. Later, David relocates the object to the basket. The story ends.",Anna,ball,2,box,True,basket,basket,1,1
+"A toy is put inside the box by Emma. Emma sees what happens next. Later, James relocates the object to the basket. The story ends.",Emma,toy,2,box,True,basket,basket,1,1
+Alice places a toy in the basket. Alice leaves and cannot see what happens. Bob moves the toy into the box. The story ends.,Alice,toy,0,basket,False,box,basket,0,1
+The box is where Alice leaves a coin. Alice remains present and observes everything. Bob subsequently puts the object in the basket. The story ends.,Alice,coin,4,box,True,basket,basket,1,1
+Anna places a ball in the basket. Anna leaves and cannot see what happens. David moves the ball into the box. The story ends.,Anna,ball,0,basket,False,box,basket,0,1
+Anna places a toy in the basket. Anna stays and watches. David moves the toy into the box. The story ends.,Anna,toy,0,basket,True,box,box,0,0
+"A toy is put inside the box by Alice. Alice sees what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,toy,2,box,True,basket,basket,1,1
+Emma chooses the basket as a place to keep a ring. Emma sees what happens next. The ring is then moved to the box by James. The story ends.,Emma,ring,5,basket,True,box,box,0,0
+"Emma hides a coin in the basket. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,coin,3,basket,False,box,basket,0,1
+Lisa places a ring in the basket. Lisa leaves and cannot see what happens. Daniel moves the ring into the box. The story ends.,Lisa,ring,0,basket,False,box,basket,0,1
+The basket is where Emma leaves a coin. Emma remains present and observes everything. James subsequently puts the object in the box. The story ends.,Emma,coin,4,basket,True,box,box,0,0
+"Initially, Sarah stores a ball in the box. Sarah remains present and observes everything. Then Tom transfers it to the basket. The story ends.",Sarah,ball,1,box,True,basket,basket,1,1
+"A ball is put inside the box by Anna. Anna is absent for what happens next. Later, David relocates the object to the basket. The story ends.",Anna,ball,2,box,False,basket,box,1,0
+"A toy is put inside the box by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,toy,2,box,True,basket,basket,1,1
+The basket is where Alice leaves a coin. Alice remains present and observes everything. Bob subsequently puts the object in the box. The story ends.,Alice,coin,4,basket,True,box,box,0,0
+"Initially, Anna stores a ring in the basket. Anna goes outside and remains there. Then David transfers it to the box. The story ends.",Anna,ring,1,basket,False,box,basket,0,1
+The box is where Lisa leaves a key. Lisa remains present and observes everything. Daniel subsequently puts the object in the basket. The story ends.,Lisa,key,4,box,True,basket,basket,1,1
+Lisa chooses the basket as a place to keep a coin. Lisa is absent for what happens next. The coin is then moved to the box by Daniel. The story ends.,Lisa,coin,5,basket,False,box,basket,0,1
+Anna chooses the box as a place to keep a key. Anna sees what happens next. The key is then moved to the basket by David. The story ends.,Anna,key,5,box,True,basket,basket,1,1
+"Lisa hides a toy in the basket. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,toy,3,basket,False,box,basket,0,1
+"Anna hides a ring in the basket. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,ring,3,basket,False,box,basket,0,1
+"Sarah hides a ball in the box. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,ball,3,box,True,basket,basket,1,1
+"Initially, Sarah stores a toy in the box. Sarah remains present and observes everything. Then Tom transfers it to the basket. The story ends.",Sarah,toy,1,box,True,basket,basket,1,1
+The basket is where Anna leaves a coin. Anna remains present and observes everything. David subsequently puts the object in the box. The story ends.,Anna,coin,4,basket,True,box,box,0,0
+The basket is where Emma leaves a ring. Emma goes outside and remains there. James subsequently puts the object in the box. The story ends.,Emma,ring,4,basket,False,box,basket,0,1
+"Initially, Sarah stores a key in the box. Sarah goes outside and remains there. Then Tom transfers it to the basket. The story ends.",Sarah,key,1,box,False,basket,box,1,0
+Alice places a toy in the box. Alice leaves and cannot see what happens. Bob moves the toy into the basket. The story ends.,Alice,toy,0,box,False,basket,box,1,0
+"Lisa hides a coin in the basket. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,coin,3,basket,False,box,basket,0,1
+Emma chooses the basket as a place to keep a ball. Emma is absent for what happens next. The ball is then moved to the box by James. The story ends.,Emma,ball,5,basket,False,box,basket,0,1
+"Initially, Anna stores a toy in the box. Anna remains present and observes everything. Then David transfers it to the basket. The story ends.",Anna,toy,1,box,True,basket,basket,1,1
+"Initially, Emma stores a toy in the basket. Emma goes outside and remains there. Then James transfers it to the box. The story ends.",Emma,toy,1,basket,False,box,basket,0,1
+Lisa chooses the box as a place to keep a coin. Lisa sees what happens next. The coin is then moved to the basket by Daniel. The story ends.,Lisa,coin,5,box,True,basket,basket,1,1
+"A ring is put inside the basket by Anna. Anna sees what happens next. Later, David relocates the object to the box. The story ends.",Anna,ring,2,basket,True,box,box,0,0
+Anna chooses the basket as a place to keep a key. Anna sees what happens next. The key is then moved to the box by David. The story ends.,Anna,key,5,basket,True,box,box,0,0
+The basket is where Sarah leaves a key. Sarah remains present and observes everything. Tom subsequently puts the object in the box. The story ends.,Sarah,key,4,basket,True,box,box,0,0
+Anna places a key in the box. Anna stays and watches. David moves the key into the basket. The story ends.,Anna,key,0,box,True,basket,basket,1,1
+Anna chooses the box as a place to keep a coin. Anna sees what happens next. The coin is then moved to the basket by David. The story ends.,Anna,coin,5,box,True,basket,basket,1,1
+"Initially, Lisa stores a ring in the box. Lisa goes outside and remains there. Then Daniel transfers it to the basket. The story ends.",Lisa,ring,1,box,False,basket,box,1,0
+"Initially, Sarah stores a coin in the box. Sarah goes outside and remains there. Then Tom transfers it to the basket. The story ends.",Sarah,coin,1,box,False,basket,box,1,0
+The box is where Sarah leaves a coin. Sarah remains present and observes everything. Tom subsequently puts the object in the basket. The story ends.,Sarah,coin,4,box,True,basket,basket,1,1
+"Initially, Anna stores a ring in the box. Anna remains present and observes everything. Then David transfers it to the basket. The story ends.",Anna,ring,1,box,True,basket,basket,1,1
+Lisa places a coin in the basket. Lisa leaves and cannot see what happens. Daniel moves the coin into the box. The story ends.,Lisa,coin,0,basket,False,box,basket,0,1
+Anna places a coin in the box. Anna stays and watches. David moves the coin into the basket. The story ends.,Anna,coin,0,box,True,basket,basket,1,1
+"A ring is put inside the box by Anna. Anna sees what happens next. Later, David relocates the object to the basket. The story ends.",Anna,ring,2,box,True,basket,basket,1,1
+Lisa places a toy in the box. Lisa stays and watches. Daniel moves the toy into the basket. The story ends.,Lisa,toy,0,box,True,basket,basket,1,1
+Alice places a coin in the basket. Alice leaves and cannot see what happens. Bob moves the coin into the box. The story ends.,Alice,coin,0,basket,False,box,basket,0,1
+"A key is put inside the box by Alice. Alice sees what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,key,2,box,True,basket,basket,1,1
+"Initially, Sarah stores a ring in the basket. Sarah remains present and observes everything. Then Tom transfers it to the box. The story ends.",Sarah,ring,1,basket,True,box,box,0,0
+Anna places a toy in the box. Anna stays and watches. David moves the toy into the basket. The story ends.,Anna,toy,0,box,True,basket,basket,1,1
+The box is where Anna leaves a ring. Anna goes outside and remains there. David subsequently puts the object in the basket. The story ends.,Anna,ring,4,box,False,basket,box,1,0
+"Initially, Alice stores a ring in the box. Alice goes outside and remains there. Then Bob transfers it to the basket. The story ends.",Alice,ring,1,box,False,basket,box,1,0
+"Anna hides a ball in the basket. Anna stays and watches. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,ball,3,basket,True,box,box,0,0
+The box is where Alice leaves a key. Alice goes outside and remains there. Bob subsequently puts the object in the basket. The story ends.,Alice,key,4,box,False,basket,box,1,0
+Emma places a coin in the box. Emma leaves and cannot see what happens. James moves the coin into the basket. The story ends.,Emma,coin,0,box,False,basket,box,1,0
+Alice places a ball in the box. Alice stays and watches. Bob moves the ball into the basket. The story ends.,Alice,ball,0,box,True,basket,basket,1,1
+Anna chooses the box as a place to keep a coin. Anna is absent for what happens next. The coin is then moved to the basket by David. The story ends.,Anna,coin,5,box,False,basket,box,1,0
+Emma chooses the basket as a place to keep a toy. Emma is absent for what happens next. The toy is then moved to the box by James. The story ends.,Emma,toy,5,basket,False,box,basket,0,1
+"Sarah hides a coin in the box. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,coin,3,box,False,basket,box,1,0
+"Emma hides a coin in the box. Emma stays and watches. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,coin,3,box,True,basket,basket,1,1
+Emma chooses the basket as a place to keep a coin. Emma sees what happens next. The coin is then moved to the box by James. The story ends.,Emma,coin,5,basket,True,box,box,0,0
+"A key is put inside the box by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,key,2,box,True,basket,basket,1,1
+Emma places a ball in the basket. Emma stays and watches. James moves the ball into the box. The story ends.,Emma,ball,0,basket,True,box,box,0,0
+The box is where Sarah leaves a ball. Sarah remains present and observes everything. Tom subsequently puts the object in the basket. The story ends.,Sarah,ball,4,box,True,basket,basket,1,1
+"Initially, Alice stores a ring in the box. Alice remains present and observes everything. Then Bob transfers it to the basket. The story ends.",Alice,ring,1,box,True,basket,basket,1,1
+Anna places a toy in the box. Anna leaves and cannot see what happens. David moves the toy into the basket. The story ends.,Anna,toy,0,box,False,basket,box,1,0
+"Lisa hides a key in the box. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,key,3,box,False,basket,box,1,0
+"A toy is put inside the basket by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,toy,2,basket,False,box,basket,0,1
+Alice places a ring in the basket. Alice stays and watches. Bob moves the ring into the box. The story ends.,Alice,ring,0,basket,True,box,box,0,0
+The basket is where Alice leaves a key. Alice goes outside and remains there. Bob subsequently puts the object in the box. The story ends.,Alice,key,4,basket,False,box,basket,0,1
+"Emma hides a ball in the box. Emma stays and watches. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,ball,3,box,True,basket,basket,1,1
+"Initially, Sarah stores a key in the box. Sarah remains present and observes everything. Then Tom transfers it to the basket. The story ends.",Sarah,key,1,box,True,basket,basket,1,1
+"A toy is put inside the box by Anna. Anna is absent for what happens next. Later, David relocates the object to the basket. The story ends.",Anna,toy,2,box,False,basket,box,1,0
+"A coin is put inside the basket by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,coin,2,basket,True,box,box,0,0
+Sarah chooses the box as a place to keep a ball. Sarah is absent for what happens next. The ball is then moved to the basket by Tom. The story ends.,Sarah,ball,5,box,False,basket,box,1,0
+"Lisa hides a ball in the box. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,ball,3,box,True,basket,basket,1,1
+"A toy is put inside the basket by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,toy,2,basket,True,box,box,0,0
+"A key is put inside the basket by Anna. Anna is absent for what happens next. Later, David relocates the object to the box. The story ends.",Anna,key,2,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a toy. Emma sees what happens next. The toy is then moved to the basket by James. The story ends.,Emma,toy,5,box,True,basket,basket,1,1
+The box is where Alice leaves a ball. Alice remains present and observes everything. Bob subsequently puts the object in the basket. The story ends.,Alice,ball,4,box,True,basket,basket,1,1
+"Initially, Lisa stores a key in the basket. Lisa goes outside and remains there. Then Daniel transfers it to the box. The story ends.",Lisa,key,1,basket,False,box,basket,0,1
+Sarah places a coin in the basket. Sarah stays and watches. Tom moves the coin into the box. The story ends.,Sarah,coin,0,basket,True,box,box,0,0
+The box is where Anna leaves a coin. Anna goes outside and remains there. David subsequently puts the object in the basket. The story ends.,Anna,coin,4,box,False,basket,box,1,0
+Sarah places a key in the basket. Sarah stays and watches. Tom moves the key into the box. The story ends.,Sarah,key,0,basket,True,box,box,0,0
+Anna places a coin in the box. Anna leaves and cannot see what happens. David moves the coin into the basket. The story ends.,Anna,coin,0,box,False,basket,box,1,0
+"A key is put inside the box by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,key,2,box,True,basket,basket,1,1
+"Initially, Alice stores a toy in the box. Alice remains present and observes everything. Then Bob transfers it to the basket. The story ends.",Alice,toy,1,box,True,basket,basket,1,1
+"A coin is put inside the box by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,coin,2,box,True,basket,basket,1,1
+Anna chooses the basket as a place to keep a ring. Anna is absent for what happens next. The ring is then moved to the box by David. The story ends.,Anna,ring,5,basket,False,box,basket,0,1
+The basket is where Lisa leaves a ring. Lisa goes outside and remains there. Daniel subsequently puts the object in the box. The story ends.,Lisa,ring,4,basket,False,box,basket,0,1
+The box is where Emma leaves a ring. Emma remains present and observes everything. James subsequently puts the object in the basket. The story ends.,Emma,ring,4,box,True,basket,basket,1,1
+"Anna hides a ball in the basket. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,ball,3,basket,False,box,basket,0,1
+"Anna hides a ball in the box. Anna stays and watches. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,ball,3,box,True,basket,basket,1,1
+The basket is where Lisa leaves a ball. Lisa remains present and observes everything. Daniel subsequently puts the object in the box. The story ends.,Lisa,ball,4,basket,True,box,box,0,0
+"Anna hides a coin in the basket. Anna stays and watches. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,coin,3,basket,True,box,box,0,0
+"A key is put inside the box by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,key,2,box,False,basket,box,1,0
+The box is where Anna leaves a ball. Anna remains present and observes everything. David subsequently puts the object in the basket. The story ends.,Anna,ball,4,box,True,basket,basket,1,1
+Alice chooses the box as a place to keep a ring. Alice is absent for what happens next. The ring is then moved to the basket by Bob. The story ends.,Alice,ring,5,box,False,basket,box,1,0
+Lisa places a toy in the box. Lisa leaves and cannot see what happens. Daniel moves the toy into the basket. The story ends.,Lisa,toy,0,box,False,basket,box,1,0
+"A toy is put inside the basket by Emma. Emma is absent for what happens next. Later, James relocates the object to the box. The story ends.",Emma,toy,2,basket,False,box,basket,0,1
+The basket is where Alice leaves a ball. Alice goes outside and remains there. Bob subsequently puts the object in the box. The story ends.,Alice,ball,4,basket,False,box,basket,0,1
+"A ring is put inside the basket by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,ring,2,basket,True,box,box,0,0
+The box is where Lisa leaves a coin. Lisa remains present and observes everything. Daniel subsequently puts the object in the basket. The story ends.,Lisa,coin,4,box,True,basket,basket,1,1
+"Sarah hides a toy in the basket. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,toy,3,basket,True,box,box,0,0
+Alice chooses the box as a place to keep a toy. Alice is absent for what happens next. The toy is then moved to the basket by Bob. The story ends.,Alice,toy,5,box,False,basket,box,1,0
+"Initially, Sarah stores a toy in the box. Sarah goes outside and remains there. Then Tom transfers it to the basket. The story ends.",Sarah,toy,1,box,False,basket,box,1,0
+"Initially, Emma stores a key in the box. Emma remains present and observes everything. Then James transfers it to the basket. The story ends.",Emma,key,1,box,True,basket,basket,1,1
+The box is where Emma leaves a toy. Emma remains present and observes everything. James subsequently puts the object in the basket. The story ends.,Emma,toy,4,box,True,basket,basket,1,1
+The box is where Lisa leaves a key. Lisa goes outside and remains there. Daniel subsequently puts the object in the basket. The story ends.,Lisa,key,4,box,False,basket,box,1,0
+"Initially, Anna stores a key in the box. Anna goes outside and remains there. Then David transfers it to the basket. The story ends.",Anna,key,1,box,False,basket,box,1,0
+"A key is put inside the basket by Emma. Emma is absent for what happens next. Later, James relocates the object to the box. The story ends.",Emma,key,2,basket,False,box,basket,0,1
+"A toy is put inside the basket by Anna. Anna is absent for what happens next. Later, David relocates the object to the box. The story ends.",Anna,toy,2,basket,False,box,basket,0,1
+"A key is put inside the basket by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,key,2,basket,False,box,basket,0,1
+"A toy is put inside the basket by Anna. Anna sees what happens next. Later, David relocates the object to the box. The story ends.",Anna,toy,2,basket,True,box,box,0,0
+"A toy is put inside the box by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,toy,2,box,False,basket,box,1,0
+The basket is where Sarah leaves a ball. Sarah goes outside and remains there. Tom subsequently puts the object in the box. The story ends.,Sarah,ball,4,basket,False,box,basket,0,1
+Sarah chooses the basket as a place to keep a toy. Sarah is absent for what happens next. The toy is then moved to the box by Tom. The story ends.,Sarah,toy,5,basket,False,box,basket,0,1
+Sarah chooses the box as a place to keep a coin. Sarah sees what happens next. The coin is then moved to the basket by Tom. The story ends.,Sarah,coin,5,box,True,basket,basket,1,1
+Sarah chooses the basket as a place to keep a toy. Sarah sees what happens next. The toy is then moved to the box by Tom. The story ends.,Sarah,toy,5,basket,True,box,box,0,0
+"Initially, Alice stores a coin in the basket. Alice remains present and observes everything. Then Bob transfers it to the box. The story ends.",Alice,coin,1,basket,True,box,box,0,0
+"A ball is put inside the basket by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,ball,2,basket,False,box,basket,0,1
+"Initially, Sarah stores a ball in the box. Sarah goes outside and remains there. Then Tom transfers it to the basket. The story ends.",Sarah,ball,1,box,False,basket,box,1,0
+"Emma hides a ring in the basket. Emma stays and watches. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,ring,3,basket,True,box,box,0,0
+Alice places a key in the basket. Alice leaves and cannot see what happens. Bob moves the key into the box. The story ends.,Alice,key,0,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a ball. Emma is absent for what happens next. The ball is then moved to the basket by James. The story ends.,Emma,ball,5,box,False,basket,box,1,0
+Alice places a ring in the basket. Alice leaves and cannot see what happens. Bob moves the ring into the box. The story ends.,Alice,ring,0,basket,False,box,basket,0,1
+"Initially, Lisa stores a coin in the box. Lisa remains present and observes everything. Then Daniel transfers it to the basket. The story ends.",Lisa,coin,1,box,True,basket,basket,1,1
+The basket is where Sarah leaves a toy. Sarah goes outside and remains there. Tom subsequently puts the object in the box. The story ends.,Sarah,toy,4,basket,False,box,basket,0,1
+Sarah places a ring in the box. Sarah stays and watches. Tom moves the ring into the basket. The story ends.,Sarah,ring,0,box,True,basket,basket,1,1
+"Alice hides a ball in the box. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,ball,3,box,False,basket,box,1,0
+"Emma hides a ring in the box. Emma stays and watches. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,ring,3,box,True,basket,basket,1,1
+The basket is where Sarah leaves a toy. Sarah remains present and observes everything. Tom subsequently puts the object in the box. The story ends.,Sarah,toy,4,basket,True,box,box,0,0
+"Emma hides a ball in the basket. Emma stays and watches. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,ball,3,basket,True,box,box,0,0
+"Alice hides a toy in the basket. Alice stays and watches. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,toy,3,basket,True,box,box,0,0
+Sarah places a toy in the box. Sarah leaves and cannot see what happens. Tom moves the toy into the basket. The story ends.,Sarah,toy,0,box,False,basket,box,1,0
+"Sarah hides a key in the box. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,key,3,box,True,basket,basket,1,1
+Emma places a key in the box. Emma leaves and cannot see what happens. James moves the key into the basket. The story ends.,Emma,key,0,box,False,basket,box,1,0
+The basket is where Sarah leaves a ball. Sarah remains present and observes everything. Tom subsequently puts the object in the box. The story ends.,Sarah,ball,4,basket,True,box,box,0,0
+"A ball is put inside the box by Emma. Emma sees what happens next. Later, James relocates the object to the basket. The story ends.",Emma,ball,2,box,True,basket,basket,1,1
+The basket is where Anna leaves a ball. Anna goes outside and remains there. David subsequently puts the object in the box. The story ends.,Anna,ball,4,basket,False,box,basket,0,1
+Sarah chooses the box as a place to keep a ball. Sarah sees what happens next. The ball is then moved to the basket by Tom. The story ends.,Sarah,ball,5,box,True,basket,basket,1,1
+Sarah places a ball in the basket. Sarah stays and watches. Tom moves the ball into the box. The story ends.,Sarah,ball,0,basket,True,box,box,0,0
+The box is where Alice leaves a ring. Alice remains present and observes everything. Bob subsequently puts the object in the basket. The story ends.,Alice,ring,4,box,True,basket,basket,1,1
+"A ball is put inside the box by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,ball,2,box,False,basket,box,1,0
+The box is where Alice leaves a toy. Alice remains present and observes everything. Bob subsequently puts the object in the basket. The story ends.,Alice,toy,4,box,True,basket,basket,1,1
+"A ring is put inside the box by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,ring,2,box,False,basket,box,1,0
+Lisa chooses the box as a place to keep a toy. Lisa is absent for what happens next. The toy is then moved to the basket by Daniel. The story ends.,Lisa,toy,5,box,False,basket,box,1,0
+"Anna hides a ball in the box. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,ball,3,box,False,basket,box,1,0
+The basket is where Alice leaves a toy. Alice goes outside and remains there. Bob subsequently puts the object in the box. The story ends.,Alice,toy,4,basket,False,box,basket,0,1
+"Initially, Sarah stores a coin in the basket. Sarah remains present and observes everything. Then Tom transfers it to the box. The story ends.",Sarah,coin,1,basket,True,box,box,0,0
+"Initially, Emma stores a key in the basket. Emma remains present and observes everything. Then James transfers it to the box. The story ends.",Emma,key,1,basket,True,box,box,0,0
+"Alice hides a toy in the box. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,toy,3,box,False,basket,box,1,0
+Alice chooses the basket as a place to keep a ring. Alice is absent for what happens next. The ring is then moved to the box by Bob. The story ends.,Alice,ring,5,basket,False,box,basket,0,1
+The box is where Sarah leaves a key. Sarah goes outside and remains there. Tom subsequently puts the object in the basket. The story ends.,Sarah,key,4,box,False,basket,box,1,0
+"Initially, Lisa stores a coin in the basket. Lisa remains present and observes everything. Then Daniel transfers it to the box. The story ends.",Lisa,coin,1,basket,True,box,box,0,0
+Emma places a toy in the basket. Emma leaves and cannot see what happens. James moves the toy into the box. The story ends.,Emma,toy,0,basket,False,box,basket,0,1
+"Initially, Alice stores a coin in the box. Alice goes outside and remains there. Then Bob transfers it to the basket. The story ends.",Alice,coin,1,box,False,basket,box,1,0
+Emma places a ball in the basket. Emma leaves and cannot see what happens. James moves the ball into the box. The story ends.,Emma,ball,0,basket,False,box,basket,0,1
+"Initially, Lisa stores a coin in the box. Lisa goes outside and remains there. Then Daniel transfers it to the basket. The story ends.",Lisa,coin,1,box,False,basket,box,1,0
+Sarah chooses the box as a place to keep a ring. Sarah is absent for what happens next. The ring is then moved to the basket by Tom. The story ends.,Sarah,ring,5,box,False,basket,box,1,0
+Lisa places a key in the basket. Lisa stays and watches. Daniel moves the key into the box. The story ends.,Lisa,key,0,basket,True,box,box,0,0
+Sarah places a ring in the box. Sarah leaves and cannot see what happens. Tom moves the ring into the basket. The story ends.,Sarah,ring,0,box,False,basket,box,1,0
+"Emma hides a ball in the box. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,ball,3,box,False,basket,box,1,0
+"A ball is put inside the basket by Emma. Emma sees what happens next. Later, James relocates the object to the box. The story ends.",Emma,ball,2,basket,True,box,box,0,0
+Alice places a ring in the box. Alice leaves and cannot see what happens. Bob moves the ring into the basket. The story ends.,Alice,ring,0,box,False,basket,box,1,0
+"A ring is put inside the basket by Anna. Anna is absent for what happens next. Later, David relocates the object to the box. The story ends.",Anna,ring,2,basket,False,box,basket,0,1
+"A coin is put inside the basket by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,coin,2,basket,False,box,basket,0,1
+"Alice hides a key in the box. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,key,3,box,False,basket,box,1,0
+Lisa chooses the box as a place to keep a coin. Lisa is absent for what happens next. The coin is then moved to the basket by Daniel. The story ends.,Lisa,coin,5,box,False,basket,box,1,0
+"Initially, Anna stores a toy in the basket. Anna remains present and observes everything. Then David transfers it to the box. The story ends.",Anna,toy,1,basket,True,box,box,0,0
+"Alice hides a ring in the basket. Alice stays and watches. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,ring,3,basket,True,box,box,0,0
+Emma chooses the basket as a place to keep a key. Emma is absent for what happens next. The key is then moved to the box by James. The story ends.,Emma,key,5,basket,False,box,basket,0,1
+"A toy is put inside the basket by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,toy,2,basket,False,box,basket,0,1
+Anna places a coin in the basket. Anna stays and watches. David moves the coin into the box. The story ends.,Anna,coin,0,basket,True,box,box,0,0
+"Initially, Anna stores a ball in the box. Anna remains present and observes everything. Then David transfers it to the basket. The story ends.",Anna,ball,1,box,True,basket,basket,1,1
+"Emma hides a toy in the basket. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,toy,3,basket,False,box,basket,0,1
+"Emma hides a toy in the box. Emma stays and watches. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,toy,3,box,True,basket,basket,1,1
+"Alice hides a toy in the basket. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,toy,3,basket,False,box,basket,0,1
+Alice places a key in the box. Alice leaves and cannot see what happens. Bob moves the key into the basket. The story ends.,Alice,key,0,box,False,basket,box,1,0
+Sarah places a key in the box. Sarah leaves and cannot see what happens. Tom moves the key into the basket. The story ends.,Sarah,key,0,box,False,basket,box,1,0
+"Anna hides a ring in the basket. Anna stays and watches. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,ring,3,basket,True,box,box,0,0
+Lisa chooses the box as a place to keep a ring. Lisa sees what happens next. The ring is then moved to the basket by Daniel. The story ends.,Lisa,ring,5,box,True,basket,basket,1,1
+The box is where Lisa leaves a toy. Lisa remains present and observes everything. Daniel subsequently puts the object in the basket. The story ends.,Lisa,toy,4,box,True,basket,basket,1,1
+Alice places a ring in the box. Alice stays and watches. Bob moves the ring into the basket. The story ends.,Alice,ring,0,box,True,basket,basket,1,1
+Sarah places a toy in the box. Sarah stays and watches. Tom moves the toy into the basket. The story ends.,Sarah,toy,0,box,True,basket,basket,1,1
+Lisa chooses the basket as a place to keep a ring. Lisa is absent for what happens next. The ring is then moved to the box by Daniel. The story ends.,Lisa,ring,5,basket,False,box,basket,0,1
+The basket is where Anna leaves a key. Anna goes outside and remains there. David subsequently puts the object in the box. The story ends.,Anna,key,4,basket,False,box,basket,0,1
+Alice places a ball in the basket. Alice leaves and cannot see what happens. Bob moves the ball into the box. The story ends.,Alice,ball,0,basket,False,box,basket,0,1
+The basket is where Anna leaves a key. Anna remains present and observes everything. David subsequently puts the object in the box. The story ends.,Anna,key,4,basket,True,box,box,0,0
+The basket is where Emma leaves a ring. Emma remains present and observes everything. James subsequently puts the object in the box. The story ends.,Emma,ring,4,basket,True,box,box,0,0
+"Lisa hides a ball in the basket. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,ball,3,basket,True,box,box,0,0
+The box is where Emma leaves a coin. Emma goes outside and remains there. James subsequently puts the object in the basket. The story ends.,Emma,coin,4,box,False,basket,box,1,0
+"Alice hides a ball in the basket. Alice stays and watches. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,ball,3,basket,True,box,box,0,0
+"A key is put inside the box by Emma. Emma is absent for what happens next. Later, James relocates the object to the basket. The story ends.",Emma,key,2,box,False,basket,box,1,0
+Emma places a key in the basket. Emma stays and watches. James moves the key into the box. The story ends.,Emma,key,0,basket,True,box,box,0,0
+The box is where Emma leaves a key. Emma remains present and observes everything. James subsequently puts the object in the basket. The story ends.,Emma,key,4,box,True,basket,basket,1,1
+"A ball is put inside the basket by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,ball,2,basket,False,box,basket,0,1
+Sarah places a toy in the basket. Sarah stays and watches. Tom moves the toy into the box. The story ends.,Sarah,toy,0,basket,True,box,box,0,0
+"A toy is put inside the box by Emma. Emma is absent for what happens next. Later, James relocates the object to the basket. The story ends.",Emma,toy,2,box,False,basket,box,1,0
+Emma places a ring in the box. Emma leaves and cannot see what happens. James moves the ring into the basket. The story ends.,Emma,ring,0,box,False,basket,box,1,0
+"Initially, Sarah stores a ring in the box. Sarah goes outside and remains there. Then Tom transfers it to the basket. The story ends.",Sarah,ring,1,box,False,basket,box,1,0
+"A ring is put inside the box by Emma. Emma is absent for what happens next. Later, James relocates the object to the basket. The story ends.",Emma,ring,2,box,False,basket,box,1,0
+Lisa chooses the basket as a place to keep a coin. Lisa sees what happens next. The coin is then moved to the box by Daniel. The story ends.,Lisa,coin,5,basket,True,box,box,0,0
+"Initially, Lisa stores a coin in the basket. Lisa goes outside and remains there. Then Daniel transfers it to the box. The story ends.",Lisa,coin,1,basket,False,box,basket,0,1
+Alice chooses the basket as a place to keep a coin. Alice sees what happens next. The coin is then moved to the box by Bob. The story ends.,Alice,coin,5,basket,True,box,box,0,0
+"Sarah hides a ring in the box. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,ring,3,box,False,basket,box,1,0
+"Initially, Anna stores a coin in the basket. Anna remains present and observes everything. Then David transfers it to the box. The story ends.",Anna,coin,1,basket,True,box,box,0,0
+Alice chooses the basket as a place to keep a ball. Alice is absent for what happens next. The ball is then moved to the box by Bob. The story ends.,Alice,ball,5,basket,False,box,basket,0,1
+Lisa chooses the basket as a place to keep a ring. Lisa sees what happens next. The ring is then moved to the box by Daniel. The story ends.,Lisa,ring,5,basket,True,box,box,0,0
+Alice chooses the basket as a place to keep a toy. Alice is absent for what happens next. The toy is then moved to the box by Bob. The story ends.,Alice,toy,5,basket,False,box,basket,0,1
+Lisa places a key in the basket. Lisa leaves and cannot see what happens. Daniel moves the key into the box. The story ends.,Lisa,key,0,basket,False,box,basket,0,1
+"Alice hides a ring in the basket. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,ring,3,basket,False,box,basket,0,1
+"Initially, Lisa stores a toy in the box. Lisa remains present and observes everything. Then Daniel transfers it to the basket. The story ends.",Lisa,toy,1,box,True,basket,basket,1,1
+"Lisa hides a key in the basket. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,key,3,basket,False,box,basket,0,1
+"Initially, Lisa stores a ball in the basket. Lisa remains present and observes everything. Then Daniel transfers it to the box. The story ends.",Lisa,ball,1,basket,True,box,box,0,0
+"Initially, Anna stores a coin in the box. Anna goes outside and remains there. Then David transfers it to the basket. The story ends.",Anna,coin,1,box,False,basket,box,1,0
+"Initially, Sarah stores a coin in the box. Sarah remains present and observes everything. Then Tom transfers it to the basket. The story ends.",Sarah,coin,1,box,True,basket,basket,1,1
+Alice chooses the box as a place to keep a ball. Alice is absent for what happens next. The ball is then moved to the basket by Bob. The story ends.,Alice,ball,5,box,False,basket,box,1,0
+"Sarah hides a key in the basket. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,key,3,basket,True,box,box,0,0
+The box is where Anna leaves a key. Anna goes outside and remains there. David subsequently puts the object in the basket. The story ends.,Anna,key,4,box,False,basket,box,1,0
+"Emma hides a coin in the box. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,coin,3,box,False,basket,box,1,0
+"Initially, Alice stores a ball in the basket. Alice goes outside and remains there. Then Bob transfers it to the box. The story ends.",Alice,ball,1,basket,False,box,basket,0,1
+"Anna hides a toy in the basket. Anna stays and watches. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,toy,3,basket,True,box,box,0,0
+Lisa places a coin in the basket. Lisa stays and watches. Daniel moves the coin into the box. The story ends.,Lisa,coin,0,basket,True,box,box,0,0
+The basket is where Emma leaves a ball. Emma remains present and observes everything. James subsequently puts the object in the box. The story ends.,Emma,ball,4,basket,True,box,box,0,0
+Lisa chooses the box as a place to keep a ring. Lisa is absent for what happens next. The ring is then moved to the basket by Daniel. The story ends.,Lisa,ring,5,box,False,basket,box,1,0
+"Initially, Alice stores a ring in the basket. Alice goes outside and remains there. Then Bob transfers it to the box. The story ends.",Alice,ring,1,basket,False,box,basket,0,1
+"Anna hides a ring in the box. Anna stays and watches. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,ring,3,box,True,basket,basket,1,1
+The box is where Alice leaves a toy. Alice goes outside and remains there. Bob subsequently puts the object in the basket. The story ends.,Alice,toy,4,box,False,basket,box,1,0
+The box is where Anna leaves a ball. Anna goes outside and remains there. David subsequently puts the object in the basket. The story ends.,Anna,ball,4,box,False,basket,box,1,0
+"A key is put inside the basket by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,key,2,basket,False,box,basket,0,1
+"Emma hides a coin in the basket. Emma stays and watches. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,coin,3,basket,True,box,box,0,0
+"Sarah hides a coin in the box. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,coin,3,box,True,basket,basket,1,1
+"Sarah hides a ball in the box. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,ball,3,box,False,basket,box,1,0
+The box is where Alice leaves a key. Alice remains present and observes everything. Bob subsequently puts the object in the basket. The story ends.,Alice,key,4,box,True,basket,basket,1,1
+Alice places a toy in the box. Alice stays and watches. Bob moves the toy into the basket. The story ends.,Alice,toy,0,box,True,basket,basket,1,1
+"Lisa hides a ring in the box. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,ring,3,box,False,basket,box,1,0
+Emma places a ring in the box. Emma stays and watches. James moves the ring into the basket. The story ends.,Emma,ring,0,box,True,basket,basket,1,1
+"Initially, Emma stores a ring in the basket. Emma goes outside and remains there. Then James transfers it to the box. The story ends.",Emma,ring,1,basket,False,box,basket,0,1
+"A coin is put inside the box by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,coin,2,box,False,basket,box,1,0
+"Alice hides a ball in the basket. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,ball,3,basket,False,box,basket,0,1
+Sarah chooses the basket as a place to keep a ball. Sarah sees what happens next. The ball is then moved to the box by Tom. The story ends.,Sarah,ball,5,basket,True,box,box,0,0
+Sarah places a ring in the basket. Sarah leaves and cannot see what happens. Tom moves the ring into the box. The story ends.,Sarah,ring,0,basket,False,box,basket,0,1
+"Initially, Alice stores a toy in the basket. Alice goes outside and remains there. Then Bob transfers it to the box. The story ends.",Alice,toy,1,basket,False,box,basket,0,1
+"Lisa hides a ball in the basket. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,ball,3,basket,False,box,basket,0,1
+"Sarah hides a coin in the basket. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,coin,3,basket,True,box,box,0,0
+"A ball is put inside the basket by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,ball,2,basket,True,box,box,0,0
+Emma chooses the box as a place to keep a key. Emma is absent for what happens next. The key is then moved to the basket by James. The story ends.,Emma,key,5,box,False,basket,box,1,0
+"A ring is put inside the box by Anna. Anna is absent for what happens next. Later, David relocates the object to the basket. The story ends.",Anna,ring,2,box,False,basket,box,1,0
+"Initially, Sarah stores a toy in the basket. Sarah remains present and observes everything. Then Tom transfers it to the box. The story ends.",Sarah,toy,1,basket,True,box,box,0,0
+"A key is put inside the basket by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,key,2,basket,True,box,box,0,0
+Alice chooses the basket as a place to keep a ring. Alice sees what happens next. The ring is then moved to the box by Bob. The story ends.,Alice,ring,5,basket,True,box,box,0,0
+Emma chooses the basket as a place to keep a toy. Emma sees what happens next. The toy is then moved to the box by James. The story ends.,Emma,toy,5,basket,True,box,box,0,0
+Emma places a ring in the basket. Emma stays and watches. James moves the ring into the box. The story ends.,Emma,ring,0,basket,True,box,box,0,0
+The basket is where Emma leaves a toy. Emma goes outside and remains there. James subsequently puts the object in the box. The story ends.,Emma,toy,4,basket,False,box,basket,0,1
+"Alice hides a key in the basket. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,key,3,basket,False,box,basket,0,1
+"Initially, Anna stores a ring in the basket. Anna remains present and observes everything. Then David transfers it to the box. The story ends.",Anna,ring,1,basket,True,box,box,0,0
+"Sarah hides a coin in the basket. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,coin,3,basket,False,box,basket,0,1
+"Initially, Sarah stores a key in the basket. Sarah remains present and observes everything. Then Tom transfers it to the box. The story ends.",Sarah,key,1,basket,True,box,box,0,0
+The basket is where Lisa leaves a toy. Lisa remains present and observes everything. Daniel subsequently puts the object in the box. The story ends.,Lisa,toy,4,basket,True,box,box,0,0
+Emma chooses the box as a place to keep a coin. Emma sees what happens next. The coin is then moved to the basket by James. The story ends.,Emma,coin,5,box,True,basket,basket,1,1
+"Initially, Sarah stores a key in the basket. Sarah goes outside and remains there. Then Tom transfers it to the box. The story ends.",Sarah,key,1,basket,False,box,basket,0,1
+The box is where Emma leaves a ball. Emma remains present and observes everything. James subsequently puts the object in the basket. The story ends.,Emma,ball,4,box,True,basket,basket,1,1
+"Sarah hides a toy in the box. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,toy,3,box,True,basket,basket,1,1
+"Emma hides a key in the box. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,key,3,box,False,basket,box,1,0
+Alice chooses the box as a place to keep a coin. Alice is absent for what happens next. The coin is then moved to the basket by Bob. The story ends.,Alice,coin,5,box,False,basket,box,1,0
+"Initially, Emma stores a ball in the basket. Emma goes outside and remains there. Then James transfers it to the box. The story ends.",Emma,ball,1,basket,False,box,basket,0,1
+Alice chooses the basket as a place to keep a ball. Alice sees what happens next. The ball is then moved to the box by Bob. The story ends.,Alice,ball,5,basket,True,box,box,0,0
+Anna places a ring in the box. Anna stays and watches. David moves the ring into the basket. The story ends.,Anna,ring,0,box,True,basket,basket,1,1
+"Initially, Sarah stores a ball in the basket. Sarah goes outside and remains there. Then Tom transfers it to the box. The story ends.",Sarah,ball,1,basket,False,box,basket,0,1
+"A ring is put inside the basket by Emma. Emma is absent for what happens next. Later, James relocates the object to the box. The story ends.",Emma,ring,2,basket,False,box,basket,0,1
+The box is where Emma leaves a key. Emma goes outside and remains there. James subsequently puts the object in the basket. The story ends.,Emma,key,4,box,False,basket,box,1,0
+Anna places a ring in the box. Anna leaves and cannot see what happens. David moves the ring into the basket. The story ends.,Anna,ring,0,box,False,basket,box,1,0
+"Emma hides a key in the box. Emma stays and watches. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,key,3,box,True,basket,basket,1,1
+"A ring is put inside the basket by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,ring,2,basket,False,box,basket,0,1
+"A coin is put inside the box by Anna. Anna is absent for what happens next. Later, David relocates the object to the basket. The story ends.",Anna,coin,2,box,False,basket,box,1,0
+The box is where Lisa leaves a ring. Lisa goes outside and remains there. Daniel subsequently puts the object in the basket. The story ends.,Lisa,ring,4,box,False,basket,box,1,0
+"Initially, Emma stores a ball in the basket. Emma remains present and observes everything. Then James transfers it to the box. The story ends.",Emma,ball,1,basket,True,box,box,0,0
+"Initially, Anna stores a ball in the basket. Anna goes outside and remains there. Then David transfers it to the box. The story ends.",Anna,ball,1,basket,False,box,basket,0,1
+"A ball is put inside the basket by Alice. Alice sees what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,ball,2,basket,True,box,box,0,0
+"Emma hides a ball in the basket. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,ball,3,basket,False,box,basket,0,1
+"A key is put inside the basket by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,key,2,basket,True,box,box,0,0
+Alice chooses the box as a place to keep a coin. Alice sees what happens next. The coin is then moved to the basket by Bob. The story ends.,Alice,coin,5,box,True,basket,basket,1,1
+The box is where Sarah leaves a ring. Sarah goes outside and remains there. Tom subsequently puts the object in the basket. The story ends.,Sarah,ring,4,box,False,basket,box,1,0
+The basket is where Lisa leaves a ring. Lisa remains present and observes everything. Daniel subsequently puts the object in the box. The story ends.,Lisa,ring,4,basket,True,box,box,0,0
+The basket is where Anna leaves a ring. Anna goes outside and remains there. David subsequently puts the object in the box. The story ends.,Anna,ring,4,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a toy. Emma is absent for what happens next. The toy is then moved to the basket by James. The story ends.,Emma,toy,5,box,False,basket,box,1,0
+"Anna hides a toy in the box. Anna stays and watches. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,toy,3,box,True,basket,basket,1,1
+"Initially, Emma stores a key in the box. Emma goes outside and remains there. Then James transfers it to the basket. The story ends.",Emma,key,1,box,False,basket,box,1,0
+Anna chooses the box as a place to keep a ball. Anna is absent for what happens next. The ball is then moved to the basket by David. The story ends.,Anna,ball,5,box,False,basket,box,1,0
+"A ball is put inside the basket by Emma. Emma is absent for what happens next. Later, James relocates the object to the box. The story ends.",Emma,ball,2,basket,False,box,basket,0,1
+"Sarah hides a ball in the basket. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,ball,3,basket,True,box,box,0,0
+Sarah places a coin in the box. Sarah leaves and cannot see what happens. Tom moves the coin into the basket. The story ends.,Sarah,coin,0,box,False,basket,box,1,0
+"A ring is put inside the basket by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,ring,2,basket,False,box,basket,0,1
+"Initially, Emma stores a toy in the box. Emma goes outside and remains there. Then James transfers it to the basket. The story ends.",Emma,toy,1,box,False,basket,box,1,0
+Sarah chooses the basket as a place to keep a ball. Sarah is absent for what happens next. The ball is then moved to the box by Tom. The story ends.,Sarah,ball,5,basket,False,box,basket,0,1
+"Anna hides a coin in the box. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,coin,3,box,False,basket,box,1,0
+The basket is where Sarah leaves a key. Sarah goes outside and remains there. Tom subsequently puts the object in the box. The story ends.,Sarah,key,4,basket,False,box,basket,0,1
+Sarah chooses the box as a place to keep a key. Sarah is absent for what happens next. The key is then moved to the basket by Tom. The story ends.,Sarah,key,5,box,False,basket,box,1,0
+"Anna hides a coin in the basket. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,coin,3,basket,False,box,basket,0,1
+Lisa chooses the basket as a place to keep a key. Lisa sees what happens next. The key is then moved to the box by Daniel. The story ends.,Lisa,key,5,basket,True,box,box,0,0
+The basket is where Alice leaves a ball. Alice remains present and observes everything. Bob subsequently puts the object in the box. The story ends.,Alice,ball,4,basket,True,box,box,0,0
+"Anna hides a key in the basket. Anna stays and watches. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,key,3,basket,True,box,box,0,0
+Anna chooses the box as a place to keep a ball. Anna sees what happens next. The ball is then moved to the basket by David. The story ends.,Anna,ball,5,box,True,basket,basket,1,1
+"A coin is put inside the basket by Anna. Anna sees what happens next. Later, David relocates the object to the box. The story ends.",Anna,coin,2,basket,True,box,box,0,0
+Alice chooses the box as a place to keep a ball. Alice sees what happens next. The ball is then moved to the basket by Bob. The story ends.,Alice,ball,5,box,True,basket,basket,1,1
+The basket is where Anna leaves a ball. Anna remains present and observes everything. David subsequently puts the object in the box. The story ends.,Anna,ball,4,basket,True,box,box,0,0
+The basket is where Alice leaves a coin. Alice goes outside and remains there. Bob subsequently puts the object in the box. The story ends.,Alice,coin,4,basket,False,box,basket,0,1
+"Initially, Alice stores a coin in the box. Alice remains present and observes everything. Then Bob transfers it to the basket. The story ends.",Alice,coin,1,box,True,basket,basket,1,1
+"Initially, Lisa stores a ring in the basket. Lisa goes outside and remains there. Then Daniel transfers it to the box. The story ends.",Lisa,ring,1,basket,False,box,basket,0,1
+The box is where Emma leaves a ball. Emma goes outside and remains there. James subsequently puts the object in the basket. The story ends.,Emma,ball,4,box,False,basket,box,1,0
+The basket is where Lisa leaves a key. Lisa goes outside and remains there. Daniel subsequently puts the object in the box. The story ends.,Lisa,key,4,basket,False,box,basket,0,1
+The box is where Sarah leaves a toy. Sarah goes outside and remains there. Tom subsequently puts the object in the basket. The story ends.,Sarah,toy,4,box,False,basket,box,1,0
+"Lisa hides a coin in the box. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,coin,3,box,False,basket,box,1,0
+"Alice hides a coin in the basket. Alice stays and watches. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,coin,3,basket,True,box,box,0,0
+"Initially, Sarah stores a toy in the basket. Sarah goes outside and remains there. Then Tom transfers it to the box. The story ends.",Sarah,toy,1,basket,False,box,basket,0,1
+Anna chooses the basket as a place to keep a ball. Anna sees what happens next. The ball is then moved to the box by David. The story ends.,Anna,ball,5,basket,True,box,box,0,0
+"A coin is put inside the box by Emma. Emma is absent for what happens next. Later, James relocates the object to the basket. The story ends.",Emma,coin,2,box,False,basket,box,1,0
+"Alice hides a key in the basket. Alice stays and watches. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,key,3,basket,True,box,box,0,0
+Sarah chooses the box as a place to keep a toy. Sarah is absent for what happens next. The toy is then moved to the basket by Tom. The story ends.,Sarah,toy,5,box,False,basket,box,1,0
+"Initially, Lisa stores a key in the box. Lisa remains present and observes everything. Then Daniel transfers it to the basket. The story ends.",Lisa,key,1,box,True,basket,basket,1,1
+"Alice hides a ring in the box. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,ring,3,box,False,basket,box,1,0
+"Initially, Emma stores a ring in the box. Emma remains present and observes everything. Then James transfers it to the basket. The story ends.",Emma,ring,1,box,True,basket,basket,1,1
+The basket is where Alice leaves a toy. Alice remains present and observes everything. Bob subsequently puts the object in the box. The story ends.,Alice,toy,4,basket,True,box,box,0,0
+"Initially, Anna stores a ring in the box. Anna goes outside and remains there. Then David transfers it to the basket. The story ends.",Anna,ring,1,box,False,basket,box,1,0
+Lisa chooses the box as a place to keep a toy. Lisa sees what happens next. The toy is then moved to the basket by Daniel. The story ends.,Lisa,toy,5,box,True,basket,basket,1,1
+"A ring is put inside the basket by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,ring,2,basket,True,box,box,0,0
+"A coin is put inside the box by Emma. Emma sees what happens next. Later, James relocates the object to the basket. The story ends.",Emma,coin,2,box,True,basket,basket,1,1
+"Initially, Alice stores a coin in the basket. Alice goes outside and remains there. Then Bob transfers it to the box. The story ends.",Alice,coin,1,basket,False,box,basket,0,1
+"Initially, Emma stores a ball in the box. Emma remains present and observes everything. Then James transfers it to the basket. The story ends.",Emma,ball,1,box,True,basket,basket,1,1
+The box is where Anna leaves a toy. Anna remains present and observes everything. David subsequently puts the object in the basket. The story ends.,Anna,toy,4,box,True,basket,basket,1,1
+"Lisa hides a ring in the box. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,ring,3,box,True,basket,basket,1,1
+"Anna hides a key in the box. Anna stays and watches. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,key,3,box,True,basket,basket,1,1
+"A key is put inside the box by Emma. Emma sees what happens next. Later, James relocates the object to the basket. The story ends.",Emma,key,2,box,True,basket,basket,1,1
+Lisa chooses the basket as a place to keep a key. Lisa is absent for what happens next. The key is then moved to the box by Daniel. The story ends.,Lisa,key,5,basket,False,box,basket,0,1
+The box is where Sarah leaves a ring. Sarah remains present and observes everything. Tom subsequently puts the object in the basket. The story ends.,Sarah,ring,4,box,True,basket,basket,1,1
+"Sarah hides a key in the basket. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,key,3,basket,False,box,basket,0,1
+"Initially, Emma stores a key in the basket. Emma goes outside and remains there. Then James transfers it to the box. The story ends.",Emma,key,1,basket,False,box,basket,0,1
+Anna chooses the basket as a place to keep a toy. Anna sees what happens next. The toy is then moved to the box by David. The story ends.,Anna,toy,5,basket,True,box,box,0,0
+"A key is put inside the box by Anna. Anna is absent for what happens next. Later, David relocates the object to the basket. The story ends.",Anna,key,2,box,False,basket,box,1,0
+Sarah chooses the box as a place to keep a coin. Sarah is absent for what happens next. The coin is then moved to the basket by Tom. The story ends.,Sarah,coin,5,box,False,basket,box,1,0
+Sarah places a ball in the basket. Sarah leaves and cannot see what happens. Tom moves the ball into the box. The story ends.,Sarah,ball,0,basket,False,box,basket,0,1
+"Initially, Alice stores a key in the basket. Alice goes outside and remains there. Then Bob transfers it to the box. The story ends.",Alice,key,1,basket,False,box,basket,0,1
+Lisa chooses the box as a place to keep a key. Lisa sees what happens next. The key is then moved to the basket by Daniel. The story ends.,Lisa,key,5,box,True,basket,basket,1,1
+The box is where Sarah leaves a key. Sarah remains present and observes everything. Tom subsequently puts the object in the basket. The story ends.,Sarah,key,4,box,True,basket,basket,1,1
+"Initially, Emma stores a coin in the box. Emma goes outside and remains there. Then James transfers it to the basket. The story ends.",Emma,coin,1,box,False,basket,box,1,0
+The basket is where Anna leaves a coin. Anna goes outside and remains there. David subsequently puts the object in the box. The story ends.,Anna,coin,4,basket,False,box,basket,0,1
+Sarah places a key in the box. Sarah stays and watches. Tom moves the key into the basket. The story ends.,Sarah,key,0,box,True,basket,basket,1,1
+"Initially, Lisa stores a toy in the box. Lisa goes outside and remains there. Then Daniel transfers it to the basket. The story ends.",Lisa,toy,1,box,False,basket,box,1,0
+Lisa places a key in the box. Lisa leaves and cannot see what happens. Daniel moves the key into the basket. The story ends.,Lisa,key,0,box,False,basket,box,1,0
+"A ball is put inside the basket by Anna. Anna is absent for what happens next. Later, David relocates the object to the box. The story ends.",Anna,ball,2,basket,False,box,basket,0,1
+Anna places a key in the box. Anna leaves and cannot see what happens. David moves the key into the basket. The story ends.,Anna,key,0,box,False,basket,box,1,0
+"A ball is put inside the basket by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,ball,2,basket,True,box,box,0,0
+"Initially, Anna stores a key in the basket. Anna remains present and observes everything. Then David transfers it to the box. The story ends.",Anna,key,1,basket,True,box,box,0,0
+"Emma hides a key in the basket. Emma stays and watches. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,key,3,basket,True,box,box,0,0
+"Initially, Sarah stores a ring in the basket. Sarah goes outside and remains there. Then Tom transfers it to the box. The story ends.",Sarah,ring,1,basket,False,box,basket,0,1
+Alice places a coin in the box. Alice stays and watches. Bob moves the coin into the basket. The story ends.,Alice,coin,0,box,True,basket,basket,1,1
+Emma places a coin in the basket. Emma leaves and cannot see what happens. James moves the coin into the box. The story ends.,Emma,coin,0,basket,False,box,basket,0,1
+Emma places a toy in the box. Emma stays and watches. James moves the toy into the basket. The story ends.,Emma,toy,0,box,True,basket,basket,1,1
+"Initially, Lisa stores a toy in the basket. Lisa remains present and observes everything. Then Daniel transfers it to the box. The story ends.",Lisa,toy,1,basket,True,box,box,0,0
+"Initially, Sarah stores a ball in the basket. Sarah remains present and observes everything. Then Tom transfers it to the box. The story ends.",Sarah,ball,1,basket,True,box,box,0,0
+"A ring is put inside the box by Emma. Emma sees what happens next. Later, James relocates the object to the basket. The story ends.",Emma,ring,2,box,True,basket,basket,1,1
+The basket is where Lisa leaves a ball. Lisa goes outside and remains there. Daniel subsequently puts the object in the box. The story ends.,Lisa,ball,4,basket,False,box,basket,0,1
+The box is where Anna leaves a ring. Anna remains present and observes everything. David subsequently puts the object in the basket. The story ends.,Anna,ring,4,box,True,basket,basket,1,1
+"A ball is put inside the box by Emma. Emma is absent for what happens next. Later, James relocates the object to the basket. The story ends.",Emma,ball,2,box,False,basket,box,1,0
+Sarah chooses the box as a place to keep a key. Sarah sees what happens next. The key is then moved to the basket by Tom. The story ends.,Sarah,key,5,box,True,basket,basket,1,1
+Anna places a coin in the basket. Anna leaves and cannot see what happens. David moves the coin into the box. The story ends.,Anna,coin,0,basket,False,box,basket,0,1
+Sarah places a toy in the basket. Sarah leaves and cannot see what happens. Tom moves the toy into the box. The story ends.,Sarah,toy,0,basket,False,box,basket,0,1
+"A ball is put inside the box by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,ball,2,box,True,basket,basket,1,1
+Alice chooses the basket as a place to keep a key. Alice is absent for what happens next. The key is then moved to the box by Bob. The story ends.,Alice,key,5,basket,False,box,basket,0,1
+"Sarah hides a toy in the basket. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,toy,3,basket,False,box,basket,0,1
+Alice chooses the box as a place to keep a ring. Alice sees what happens next. The ring is then moved to the basket by Bob. The story ends.,Alice,ring,5,box,True,basket,basket,1,1
+"Initially, Lisa stores a ring in the basket. Lisa remains present and observes everything. Then Daniel transfers it to the box. The story ends.",Lisa,ring,1,basket,True,box,box,0,0
+The box is where Lisa leaves a ball. Lisa remains present and observes everything. Daniel subsequently puts the object in the basket. The story ends.,Lisa,ball,4,box,True,basket,basket,1,1
+Emma chooses the basket as a place to keep a key. Emma sees what happens next. The key is then moved to the box by James. The story ends.,Emma,key,5,basket,True,box,box,0,0
+Sarah places a ball in the box. Sarah leaves and cannot see what happens. Tom moves the ball into the basket. The story ends.,Sarah,ball,0,box,False,basket,box,1,0
+Sarah chooses the basket as a place to keep a coin. Sarah sees what happens next. The coin is then moved to the box by Tom. The story ends.,Sarah,coin,5,basket,True,box,box,0,0
+Emma chooses the basket as a place to keep a ball. Emma sees what happens next. The ball is then moved to the box by James. The story ends.,Emma,ball,5,basket,True,box,box,0,0
+"A key is put inside the basket by Alice. Alice sees what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,key,2,basket,True,box,box,0,0
+"Anna hides a coin in the box. Anna stays and watches. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,coin,3,box,True,basket,basket,1,1
+"A ball is put inside the basket by Anna. Anna sees what happens next. Later, David relocates the object to the box. The story ends.",Anna,ball,2,basket,True,box,box,0,0
+"Sarah hides a ring in the basket. Sarah stays and watches. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,ring,3,basket,True,box,box,0,0
+"Anna hides a ring in the box. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,ring,3,box,False,basket,box,1,0
+"A coin is put inside the basket by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,coin,2,basket,True,box,box,0,0
+"A ring is put inside the box by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,ring,2,box,False,basket,box,1,0
+Alice places a key in the box. Alice stays and watches. Bob moves the key into the basket. The story ends.,Alice,key,0,box,True,basket,basket,1,1
+"A ring is put inside the box by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,ring,2,box,True,basket,basket,1,1
+Lisa chooses the basket as a place to keep a ball. Lisa is absent for what happens next. The ball is then moved to the box by Daniel. The story ends.,Lisa,ball,5,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a coin. Emma is absent for what happens next. The coin is then moved to the basket by James. The story ends.,Emma,coin,5,box,False,basket,box,1,0
+The basket is where Emma leaves a toy. Emma remains present and observes everything. James subsequently puts the object in the box. The story ends.,Emma,toy,4,basket,True,box,box,0,0
+"Initially, Alice stores a ball in the box. Alice remains present and observes everything. Then Bob transfers it to the basket. The story ends.",Alice,ball,1,box,True,basket,basket,1,1
+"A key is put inside the basket by Emma. Emma sees what happens next. Later, James relocates the object to the box. The story ends.",Emma,key,2,basket,True,box,box,0,0
+The box is where Sarah leaves a toy. Sarah remains present and observes everything. Tom subsequently puts the object in the basket. The story ends.,Sarah,toy,4,box,True,basket,basket,1,1
+Sarah chooses the basket as a place to keep a key. Sarah is absent for what happens next. The key is then moved to the box by Tom. The story ends.,Sarah,key,5,basket,False,box,basket,0,1
+Lisa chooses the basket as a place to keep a toy. Lisa is absent for what happens next. The toy is then moved to the box by Daniel. The story ends.,Lisa,toy,5,basket,False,box,basket,0,1
+"A coin is put inside the box by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,coin,2,box,False,basket,box,1,0
+"Sarah hides a ring in the basket. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,ring,3,basket,False,box,basket,0,1
+"Initially, Lisa stores a toy in the basket. Lisa goes outside and remains there. Then Daniel transfers it to the box. The story ends.",Lisa,toy,1,basket,False,box,basket,0,1
+Anna places a ring in the basket. Anna stays and watches. David moves the ring into the box. The story ends.,Anna,ring,0,basket,True,box,box,0,0
+"A coin is put inside the box by Anna. Anna sees what happens next. Later, David relocates the object to the basket. The story ends.",Anna,coin,2,box,True,basket,basket,1,1
+"A coin is put inside the basket by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,coin,2,basket,False,box,basket,0,1
+Lisa places a ball in the box. Lisa leaves and cannot see what happens. Daniel moves the ball into the basket. The story ends.,Lisa,ball,0,box,False,basket,box,1,0
+The basket is where Alice leaves a key. Alice remains present and observes everything. Bob subsequently puts the object in the box. The story ends.,Alice,key,4,basket,True,box,box,0,0
+Sarah places a key in the basket. Sarah leaves and cannot see what happens. Tom moves the key into the box. The story ends.,Sarah,key,0,basket,False,box,basket,0,1
+Emma places a coin in the box. Emma stays and watches. James moves the coin into the basket. The story ends.,Emma,coin,0,box,True,basket,basket,1,1
+The box is where Alice leaves a ring. Alice goes outside and remains there. Bob subsequently puts the object in the basket. The story ends.,Alice,ring,4,box,False,basket,box,1,0
+"A key is put inside the basket by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,key,2,basket,False,box,basket,0,1
+"Emma hides a key in the basket. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,key,3,basket,False,box,basket,0,1
+"A ball is put inside the box by Alice. Alice sees what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,ball,2,box,True,basket,basket,1,1
+"Initially, Emma stores a coin in the basket. Emma remains present and observes everything. Then James transfers it to the box. The story ends.",Emma,coin,1,basket,True,box,box,0,0
+Emma places a key in the basket. Emma leaves and cannot see what happens. James moves the key into the box. The story ends.,Emma,key,0,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a key. Emma sees what happens next. The key is then moved to the basket by James. The story ends.,Emma,key,5,box,True,basket,basket,1,1
+Alice chooses the box as a place to keep a key. Alice is absent for what happens next. The key is then moved to the basket by Bob. The story ends.,Alice,key,5,box,False,basket,box,1,0
+"A toy is put inside the basket by Emma. Emma sees what happens next. Later, James relocates the object to the box. The story ends.",Emma,toy,2,basket,True,box,box,0,0
+The box is where Anna leaves a toy. Anna goes outside and remains there. David subsequently puts the object in the basket. The story ends.,Anna,toy,4,box,False,basket,box,1,0
+"A ball is put inside the box by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,ball,2,box,True,basket,basket,1,1
+"Lisa hides a ring in the basket. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,ring,3,basket,True,box,box,0,0
+"A toy is put inside the box by Anna. Anna sees what happens next. Later, David relocates the object to the basket. The story ends.",Anna,toy,2,box,True,basket,basket,1,1
+The basket is where Alice leaves a ring. Alice remains present and observes everything. Bob subsequently puts the object in the box. The story ends.,Alice,ring,4,basket,True,box,box,0,0
+"Anna hides a toy in the basket. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,toy,3,basket,False,box,basket,0,1
+The basket is where Anna leaves a ring. Anna remains present and observes everything. David subsequently puts the object in the box. The story ends.,Anna,ring,4,basket,True,box,box,0,0
+"Initially, Emma stores a ring in the basket. Emma remains present and observes everything. Then James transfers it to the box. The story ends.",Emma,ring,1,basket,True,box,box,0,0
+Lisa places a ball in the basket. Lisa stays and watches. Daniel moves the ball into the box. The story ends.,Lisa,ball,0,basket,True,box,box,0,0
+The basket is where Lisa leaves a toy. Lisa goes outside and remains there. Daniel subsequently puts the object in the box. The story ends.,Lisa,toy,4,basket,False,box,basket,0,1
+"Initially, Emma stores a toy in the box. Emma remains present and observes everything. Then James transfers it to the basket. The story ends.",Emma,toy,1,box,True,basket,basket,1,1
+Anna chooses the basket as a place to keep a ball. Anna is absent for what happens next. The ball is then moved to the box by David. The story ends.,Anna,ball,5,basket,False,box,basket,0,1
+Emma chooses the box as a place to keep a ball. Emma sees what happens next. The ball is then moved to the basket by James. The story ends.,Emma,ball,5,box,True,basket,basket,1,1
+Lisa places a key in the box. Lisa stays and watches. Daniel moves the key into the basket. The story ends.,Lisa,key,0,box,True,basket,basket,1,1
+Alice places a coin in the basket. Alice stays and watches. Bob moves the coin into the box. The story ends.,Alice,coin,0,basket,True,box,box,0,0
+"Initially, Sarah stores a ring in the box. Sarah remains present and observes everything. Then Tom transfers it to the basket. The story ends.",Sarah,ring,1,box,True,basket,basket,1,1
+Sarah places a ball in the box. Sarah stays and watches. Tom moves the ball into the basket. The story ends.,Sarah,ball,0,box,True,basket,basket,1,1
+The box is where Anna leaves a coin. Anna remains present and observes everything. David subsequently puts the object in the basket. The story ends.,Anna,coin,4,box,True,basket,basket,1,1
+"Lisa hides a ring in the basket. Lisa leaves and cannot see what happens. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,ring,3,basket,False,box,basket,0,1
+"Initially, Anna stores a key in the basket. Anna goes outside and remains there. Then David transfers it to the box. The story ends.",Anna,key,1,basket,False,box,basket,0,1
+"A ring is put inside the box by Alice. Alice sees what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,ring,2,box,True,basket,basket,1,1
+Sarah places a coin in the box. Sarah stays and watches. Tom moves the coin into the basket. The story ends.,Sarah,coin,0,box,True,basket,basket,1,1
+"Emma hides a ring in the box. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the basket. The story ends.",Emma,ring,3,box,False,basket,box,1,0
+"A coin is put inside the basket by Anna. Anna is absent for what happens next. Later, David relocates the object to the box. The story ends.",Anna,coin,2,basket,False,box,basket,0,1
+"A toy is put inside the basket by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,toy,2,basket,False,box,basket,0,1
+The box is where Lisa leaves a ball. Lisa goes outside and remains there. Daniel subsequently puts the object in the basket. The story ends.,Lisa,ball,4,box,False,basket,box,1,0
+The basket is where Sarah leaves a coin. Sarah goes outside and remains there. Tom subsequently puts the object in the box. The story ends.,Sarah,coin,4,basket,False,box,basket,0,1
+Anna chooses the box as a place to keep a ring. Anna is absent for what happens next. The ring is then moved to the basket by David. The story ends.,Anna,ring,5,box,False,basket,box,1,0
+"A toy is put inside the box by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,toy,2,box,False,basket,box,1,0
+"A ball is put inside the box by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,ball,2,box,False,basket,box,1,0
+"Initially, Lisa stores a ball in the box. Lisa goes outside and remains there. Then Daniel transfers it to the basket. The story ends.",Lisa,ball,1,box,False,basket,box,1,0
+The box is where Alice leaves a ball. Alice goes outside and remains there. Bob subsequently puts the object in the basket. The story ends.,Alice,ball,4,box,False,basket,box,1,0
+The box is where Lisa leaves a ring. Lisa remains present and observes everything. Daniel subsequently puts the object in the basket. The story ends.,Lisa,ring,4,box,True,basket,basket,1,1
+"Initially, Alice stores a key in the box. Alice goes outside and remains there. Then Bob transfers it to the basket. The story ends.",Alice,key,1,box,False,basket,box,1,0
+"Anna hides a toy in the box. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,toy,3,box,False,basket,box,1,0
+Alice places a ball in the box. Alice leaves and cannot see what happens. Bob moves the ball into the basket. The story ends.,Alice,ball,0,box,False,basket,box,1,0
+Sarah chooses the basket as a place to keep a ring. Sarah sees what happens next. The ring is then moved to the box by Tom. The story ends.,Sarah,ring,5,basket,True,box,box,0,0
+Anna places a ball in the box. Anna stays and watches. David moves the ball into the basket. The story ends.,Anna,ball,0,box,True,basket,basket,1,1
+"A key is put inside the box by Alice. Alice is absent for what happens next. Later, Bob relocates the object to the basket. The story ends.",Alice,key,2,box,False,basket,box,1,0
+Emma places a coin in the basket. Emma stays and watches. James moves the coin into the box. The story ends.,Emma,coin,0,basket,True,box,box,0,0
+Alice chooses the box as a place to keep a toy. Alice sees what happens next. The toy is then moved to the basket by Bob. The story ends.,Alice,toy,5,box,True,basket,basket,1,1
+The basket is where Emma leaves a key. Emma goes outside and remains there. James subsequently puts the object in the box. The story ends.,Emma,key,4,basket,False,box,basket,0,1
+The basket is where Sarah leaves a coin. Sarah remains present and observes everything. Tom subsequently puts the object in the box. The story ends.,Sarah,coin,4,basket,True,box,box,0,0
+"Lisa hides a key in the basket. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the box. The story ends.",Lisa,key,3,basket,True,box,box,0,0
+Anna places a toy in the basket. Anna leaves and cannot see what happens. David moves the toy into the box. The story ends.,Anna,toy,0,basket,False,box,basket,0,1
+"Emma hides a ring in the basket. Emma leaves and cannot see what happens. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,ring,3,basket,False,box,basket,0,1
+"Sarah hides a key in the box. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the basket. The story ends.",Sarah,key,3,box,False,basket,box,1,0
+"A ball is put inside the box by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,ball,2,box,False,basket,box,1,0
+Alice places a coin in the box. Alice leaves and cannot see what happens. Bob moves the coin into the basket. The story ends.,Alice,coin,0,box,False,basket,box,1,0
+"Alice hides a coin in the basket. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the box. The story ends.",Alice,coin,3,basket,False,box,basket,0,1
+"Anna hides a key in the basket. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the box. The story ends.",Anna,key,3,basket,False,box,basket,0,1
+"A coin is put inside the box by Lisa. Lisa is absent for what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,coin,2,box,False,basket,box,1,0
+"Initially, Lisa stores a key in the basket. Lisa remains present and observes everything. Then Daniel transfers it to the box. The story ends.",Lisa,key,1,basket,True,box,box,0,0
+Anna chooses the basket as a place to keep a coin. Anna sees what happens next. The coin is then moved to the box by David. The story ends.,Anna,coin,5,basket,True,box,box,0,0
+The box is where Anna leaves a key. Anna remains present and observes everything. David subsequently puts the object in the basket. The story ends.,Anna,key,4,box,True,basket,basket,1,1
+Anna chooses the box as a place to keep a key. Anna is absent for what happens next. The key is then moved to the basket by David. The story ends.,Anna,key,5,box,False,basket,box,1,0
+Alice chooses the box as a place to keep a key. Alice sees what happens next. The key is then moved to the basket by Bob. The story ends.,Alice,key,5,box,True,basket,basket,1,1
+"A ball is put inside the basket by Sarah. Sarah is absent for what happens next. Later, Tom relocates the object to the box. The story ends.",Sarah,ball,2,basket,False,box,basket,0,1
+Lisa chooses the basket as a place to keep a ball. Lisa sees what happens next. The ball is then moved to the box by Daniel. The story ends.,Lisa,ball,5,basket,True,box,box,0,0
+"Initially, Anna stores a toy in the box. Anna goes outside and remains there. Then David transfers it to the basket. The story ends.",Anna,toy,1,box,False,basket,box,1,0
+The basket is where Lisa leaves a coin. Lisa goes outside and remains there. Daniel subsequently puts the object in the box. The story ends.,Lisa,coin,4,basket,False,box,basket,0,1
+Alice chooses the basket as a place to keep a toy. Alice sees what happens next. The toy is then moved to the box by Bob. The story ends.,Alice,toy,5,basket,True,box,box,0,0
+Sarah places a ring in the basket. Sarah stays and watches. Tom moves the ring into the box. The story ends.,Sarah,ring,0,basket,True,box,box,0,0
+The basket is where Lisa leaves a coin. Lisa remains present and observes everything. Daniel subsequently puts the object in the box. The story ends.,Lisa,coin,4,basket,True,box,box,0,0
+Lisa chooses the box as a place to keep a ball. Lisa sees what happens next. The ball is then moved to the basket by Daniel. The story ends.,Lisa,ball,5,box,True,basket,basket,1,1
+"A coin is put inside the box by Sarah. Sarah sees what happens next. Later, Tom relocates the object to the basket. The story ends.",Sarah,coin,2,box,True,basket,basket,1,1
+Emma places a ball in the box. Emma leaves and cannot see what happens. James moves the ball into the basket. The story ends.,Emma,ball,0,box,False,basket,box,1,0
+"Alice hides a coin in the box. Alice leaves and cannot see what happens. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,coin,3,box,False,basket,box,1,0
+The basket is where Sarah leaves a ring. Sarah goes outside and remains there. Tom subsequently puts the object in the box. The story ends.,Sarah,ring,4,basket,False,box,basket,0,1
+"Initially, Lisa stores a ball in the box. Lisa remains present and observes everything. Then Daniel transfers it to the basket. The story ends.",Lisa,ball,1,box,True,basket,basket,1,1
+"A ring is put inside the box by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the basket. The story ends.",Lisa,ring,2,box,True,basket,basket,1,1
+"Initially, Anna stores a toy in the basket. Anna goes outside and remains there. Then David transfers it to the box. The story ends.",Anna,toy,1,basket,False,box,basket,0,1
+"Anna hides a key in the box. Anna leaves and cannot see what happens. Afterwards, David takes it out and puts it in the basket. The story ends.",Anna,key,3,box,False,basket,box,1,0
+The box is where Alice leaves a coin. Alice goes outside and remains there. Bob subsequently puts the object in the basket. The story ends.,Alice,coin,4,box,False,basket,box,1,0
+The basket is where Anna leaves a toy. Anna goes outside and remains there. David subsequently puts the object in the box. The story ends.,Anna,toy,4,basket,False,box,basket,0,1
+"Sarah hides a ball in the basket. Sarah leaves and cannot see what happens. Afterwards, Tom takes it out and puts it in the box. The story ends.",Sarah,ball,3,basket,False,box,basket,0,1
+"Alice hides a toy in the box. Alice stays and watches. Afterwards, Bob takes it out and puts it in the basket. The story ends.",Alice,toy,3,box,True,basket,basket,1,1
+"Initially, Emma stores a toy in the basket. Emma remains present and observes everything. Then James transfers it to the box. The story ends.",Emma,toy,1,basket,True,box,box,0,0
+Anna places a ring in the basket. Anna leaves and cannot see what happens. David moves the ring into the box. The story ends.,Anna,ring,0,basket,False,box,basket,0,1
+"Lisa hides a coin in the box. Lisa stays and watches. Afterwards, Daniel takes it out and puts it in the basket. The story ends.",Lisa,coin,3,box,True,basket,basket,1,1
+Anna places a key in the basket. Anna leaves and cannot see what happens. David moves the key into the box. The story ends.,Anna,key,0,basket,False,box,basket,0,1
+The basket is where Sarah leaves a ring. Sarah remains present and observes everything. Tom subsequently puts the object in the box. The story ends.,Sarah,ring,4,basket,True,box,box,0,0
+"Emma hides a toy in the basket. Emma stays and watches. Afterwards, James takes it out and puts it in the box. The story ends.",Emma,toy,3,basket,True,box,box,0,0
+"A coin is put inside the basket by Alice. Alice sees what happens next. Later, Bob relocates the object to the box. The story ends.",Alice,coin,2,basket,True,box,box,0,0
+The basket is where Lisa leaves a key. Lisa remains present and observes everything. Daniel subsequently puts the object in the box. The story ends.,Lisa,key,4,basket,True,box,box,0,0
+"Initially, Emma stores a ball in the box. Emma goes outside and remains there. Then James transfers it to the basket. The story ends.",Emma,ball,1,box,False,basket,box,1,0
+Emma places a ball in the box. Emma stays and watches. James moves the ball into the basket. The story ends.,Emma,ball,0,box,True,basket,basket,1,1
+Lisa places a toy in the basket. Lisa leaves and cannot see what happens. Daniel moves the toy into the box. The story ends.,Lisa,toy,0,basket,False,box,basket,0,1
+"Initially, Alice stores a key in the basket. Alice remains present and observes everything. Then Bob transfers it to the box. The story ends.",Alice,key,1,basket,True,box,box,0,0
+"A toy is put inside the basket by Lisa. Lisa sees what happens next. Later, Daniel relocates the object to the box. The story ends.",Lisa,toy,2,basket,True,box,box,0,0
+The basket is where Emma leaves a coin. Emma goes outside and remains there. James subsequently puts the object in the box. The story ends.,Emma,coin,4,basket,False,box,basket,0,1
+"Initially, Alice stores a ball in the basket. Alice remains present and observes everything. Then Bob transfers it to the box. The story ends.",Alice,ball,1,basket,True,box,box,0,0

@@ -25,19 +25,19 @@ The dataset independently varies objective location and observation status, with
 
 ## Model and Technologies
 
-| Component | Specification |
-|---|---|
-| Language model | Qwen2.5-0.5B-Instruct |
-| Parameters | 494M |
-| Transformer layers | 24 |
-| Hidden dimension | 896 |
-| Dataset | 600 synthetic scenarios |
-| Training/test split | 400/200 |
-| Deep learning | PyTorch, Hugging Face Transformers |
-| Probing | Scikit-learn, regularised logistic regression |
-| Data analysis | NumPy, pandas |
-| Visualisation | Matplotlib |
-| Hardware | Apple Silicon, MPS |
+| Component           | Specification                                 |
+| ------------------- | --------------------------------------------- |
+| Language model      | Qwen2.5-0.5B-Instruct                         |
+| Parameters          | 494M                                          |
+| Transformer layers  | 24                                            |
+| Hidden dimension    | 896                                           |
+| Dataset             | 600 synthetic scenarios                       |
+| Training/test split | 400/200                                       |
+| Deep learning       | PyTorch, Hugging Face Transformers            |
+| Probing             | Scikit-learn, regularised logistic regression |
+| Data analysis       | NumPy, pandas                                 |
+| Visualisation       | Matplotlib                                    |
+| Hardware            | Apple Silicon, MPS                            |
 
 The pretrained language model remains frozen throughout all experiments.
 
@@ -47,14 +47,14 @@ The pretrained language model remains frozen throughout all experiments.
 
 We evaluate the model's ability to distinguish objective reality from agent-specific belief using conditional next-token probabilities.
 
-| Task | Overall | True-belief | False-belief |
-|---|---:|---:|---:|
-| Reality | 73.5% | 76% | 71% |
-| Belief | 51.5% | 74% | 29% |
+| Task    | Overall | True-belief | False-belief |
+| ------- | ------: | ----------: | -----------: |
+| Reality |   73.5% |         76% |          71% |
+| Belief  |   51.5% |         74% |          29% |
 
 The model exhibits a behavioural reality bias under the forced-choice evaluation protocol, with belief prediction accuracy decreasing by 45 percentage points when beliefs contradict reality.
 
-![Behavioural performance](figures/behavioural_performance.png)
+
 
 ### 2. Layer-wise Linear Probing
 
@@ -66,7 +66,7 @@ We extract final-token hidden-state representations across all transformer layer
 
 Objective reality is substantially more accessible to linear decoding than agent-specific belief under the selected probing setup.
 
-![Layer-wise probing](figures/layerwise_probe_accuracy.png)
+
 
 ### 3. Compositional Belief Decoding
 
@@ -74,31 +74,31 @@ We investigate whether belief information can be reconstructed by independently 
 
 The resulting predictions are combined using an externally specified XNOR operation.
 
-| Metric at layer 1 | Accuracy |
-|---|---:|
-| Observation decoding | 100% |
-| Reality decoding | 91% |
-| Direct belief decoding | 50% |
-| Compositional belief decoding | 91% |
-| Compositional false-belief decoding | 100% |
+| Metric at layer 1                   | Accuracy |
+| ----------------------------------- | -------: |
+| Observation decoding                |     100% |
+| Reality decoding                    |      91% |
+| Direct belief decoding              |      50% |
+| Compositional belief decoding       |      91% |
+| Compositional false-belief decoding |     100% |
 
 Compositional decoding improves belief accuracy by 41 percentage points relative to direct linear decoding at the same layer.
 
-![Compositional decoding](figures/compositional_belief_decoding.png)
+
 
 ### 4. Question-Conditioned Probing
 
 We compare belief decodability when the model receives only the story, a reality question or a belief question.
 
-| Input condition | Best layer | Belief accuracy |
-|---|---:|---:|
-| Story only | 10 | 53.5% |
-| Reality-conditioned | 21 | 58.5% |
-| Belief-conditioned | 19 | 63.5% |
+| Input condition     | Best layer | Belief accuracy |
+| ------------------- | ---------: | --------------: |
+| Story only          |         10 |           53.5% |
+| Reality-conditioned |         21 |           58.5% |
+| Belief-conditioned  |         19 |           63.5% |
 
 The results suggest that the accessibility of belief-related information depends on input context.
 
-![Question-conditioned probing](figures/question_conditioned_probing.png)
+
 
 ## Key Findings
 
@@ -111,25 +111,27 @@ These findings highlight the distinction between information availability, linea
 
 ## Repository Structure
 
-    llm-belief-representations/
-    ├── belief_probing.ipynb
-    ├── data/
-    │   ├── belief_dataset.csv
-    │   ├── train.csv
-    │   ├── test.csv
-    │   ├── behavioural_results.csv
-    │   ├── probe_results.csv
-    │   ├── compositional_results.csv
-    │   └── question_conditioned_results.csv
-    ├── figures/
-    │   ├── behavioural_performance.png
-    │   ├── layerwise_probe_accuracy.png
-    │   ├── false_belief_probe_accuracy.png
-    │   ├── compositional_belief_decoding.png
-    │   └── question_conditioned_probing.png
-    ├── requirements.txt
-    ├── .gitignore
-    └── README.md
+```
+llm-belief-representations/
+├── belief_probing.ipynb
+├── data/
+│   ├── belief_dataset.csv
+│   ├── train.csv
+│   ├── test.csv
+│   ├── behavioural_results.csv
+│   ├── probe_results.csv
+│   ├── compositional_results.csv
+│   └── question_conditioned_results.csv
+├── figures/
+│   ├── behavioural_performance.png
+│   ├── layerwise_probe_accuracy.png
+│   ├── false_belief_probe_accuracy.png
+│   ├── compositional_belief_decoding.png
+│   └── question_conditioned_probing.png
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
 ## Installation and Reproduction
 
@@ -186,3 +188,4 @@ Research interests: mechanistic interpretability, machine learning, computationa
 ### AI Assistance Disclosure
 
 This project was developed with the assistance of ChatGPT (OpenAI) for experimental design, code implementation, methodological discussion and documentation. All experiments were executed locally by the author, who reviewed the methodology, examined the experimental outputs and critically evaluated the findings and limitations.
+

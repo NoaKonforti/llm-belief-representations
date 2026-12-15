@@ -1,0 +1,76 @@
+condition,layer,accuracy,true_belief_accuracy,false_belief_accuracy
+Story only,0,0.5,0.5,0.5
+Story only,1,0.5,0.5,0.5
+Story only,2,0.5,0.5,0.5
+Story only,3,0.5,0.5,0.5
+Story only,4,0.515,0.58,0.45
+Story only,5,0.5,0.5,0.5
+Story only,6,0.5,0.5,0.5
+Story only,7,0.51,0.47,0.55
+Story only,8,0.5,0.5,0.5
+Story only,9,0.505,0.5,0.51
+Story only,10,0.535,0.5,0.57
+Story only,11,0.495,0.49,0.5
+Story only,12,0.5,0.46,0.54
+Story only,13,0.505,0.51,0.5
+Story only,14,0.51,0.5,0.52
+Story only,15,0.505,0.49,0.52
+Story only,16,0.505,0.51,0.5
+Story only,17,0.52,0.56,0.48
+Story only,18,0.505,0.53,0.48
+Story only,19,0.51,0.56,0.46
+Story only,20,0.53,0.59,0.47
+Story only,21,0.52,0.55,0.49
+Story only,22,0.505,0.52,0.49
+Story only,23,0.5,0.54,0.46
+Story only,24,0.505,0.51,0.5
+reality,0,0.5,0.5,0.5
+reality,1,0.5,0.75,0.25
+reality,2,0.53,0.56,0.5
+reality,3,0.575,0.65,0.5
+reality,4,0.5,0.5,0.5
+reality,5,0.5,0.5,0.5
+reality,6,0.505,0.5,0.51
+reality,7,0.5,0.5,0.5
+reality,8,0.51,0.52,0.5
+reality,9,0.56,0.62,0.5
+reality,10,0.495,0.49,0.5
+reality,11,0.515,0.52,0.51
+reality,12,0.495,0.48,0.51
+reality,13,0.51,0.44,0.58
+reality,14,0.51,0.18,0.84
+reality,15,0.53,0.31,0.75
+reality,16,0.58,0.41,0.75
+reality,17,0.505,0.42,0.59
+reality,18,0.48,0.38,0.58
+reality,19,0.475,0.36,0.59
+reality,20,0.535,0.46,0.61
+reality,21,0.585,0.31,0.86
+reality,22,0.565,0.15,0.98
+reality,23,0.555,0.15,0.96
+reality,24,0.575,0.15,1.0
+belief,0,0.5,0.5,0.5
+belief,1,0.545,0.51,0.58
+belief,2,0.5,0.5,0.5
+belief,3,0.505,0.5,0.51
+belief,4,0.53,0.47,0.59
+belief,5,0.565,0.5,0.63
+belief,6,0.5,0.5,0.5
+belief,7,0.5,0.5,0.5
+belief,8,0.5,0.5,0.5
+belief,9,0.5,0.5,0.5
+belief,10,0.5,0.49,0.51
+belief,11,0.485,0.47,0.5
+belief,12,0.535,0.54,0.53
+belief,13,0.565,0.48,0.65
+belief,14,0.56,0.18,0.94
+belief,15,0.59,0.53,0.65
+belief,16,0.545,0.36,0.73
+belief,17,0.565,0.35,0.78
+belief,18,0.605,0.39,0.82
+belief,19,0.635,0.53,0.74
+belief,20,0.595,0.59,0.6
+belief,21,0.415,0.06,0.77
+belief,22,0.48,0.1,0.86
+belief,23,0.565,0.17,0.96
+belief,24,0.495,0.22,0.77
