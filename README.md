@@ -133,31 +133,6 @@ llm-belief-representations/
 └── README.md
 ```
 
-## Installation and Reproduction
-
-Clone the repository:
-
-```bash
-git clone https://github.com/NoaKonforti/llm-belief-representations.git
-cd llm-belief-representations
-```
-
-Create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Launch the notebook:
-
-```bash
-jupyter notebook belief_probing.ipynb
-```
-
-The pretrained model weights are downloaded automatically from Hugging Face during the first execution. No API key is required.
-
 ## Limitations
 
 This is an exploratory study conducted on a single small language model and a controlled synthetic dataset.
